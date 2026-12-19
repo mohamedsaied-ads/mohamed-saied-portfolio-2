@@ -2,6 +2,7 @@ const I18N = {
   ar: {
     brand_name: "محمد سعيد",
     nav_cases: "دراسات الحالة",
+    nav_calc: "الحاسبة",
     nav_pages: "الصفحات",
     nav_services: "الخدمات",
     nav_about: "عني",
@@ -60,11 +61,31 @@ const I18N = {
     visit_page: "زيارة الصفحة",
     lang_btn: "EN",
     total_spend: "إجمالي الصرف",
-    verified_campaigns: "حملات موثّقة"
+    verified_campaigns: "حملات موثّقة",
+    calc_kicker: "تجربة تفاعلية • بناءً على متوسطات حقيقية",
+    calc_title: "احسب النتائج المتوقعة لميزانيتك",
+    calc_desc: "حرّك المؤشر واختار هدف حملتك عشان تشوف تقدير تقريبي للظهور والوصول والنتائج بناءً على أداء حملاتي الموثّقة.",
+    calc_goal_label: "هدف الحملة",
+    calc_goal_msg: "رسائل (Messaging)",
+    calc_goal_eng: "تفاعل (Engagement)",
+    calc_goal_clk: "زيارات / نقرات",
+    calc_curr_label: "العملة",
+    calc_budget_label: "الميزانية الشهرية المقترحة",
+    calc_disclaimer: "* الأرقام تقديرية مستندة إلى متوسطات تقارير StepsLearning و Robo Toys الفعلية (وقد تختلف حسب المجال والاستهداف).",
+    calc_out_title: "توقعات الأداء التقديرية",
+    calc_impr: "ظهور متوقع",
+    calc_reach: "وصول متوقع",
+    calc_cpr: "متوسط تكلفة النتيجة",
+    calc_cta: "ابعتلي الخطة دي على واتساب",
+    metric_impressions: "ظهور",
+    metric_reach: "وصول",
+    metric_results: "نتائج",
+    metric_spend: "صرف"
   },
   en: {
     brand_name: "Mohamed Saied",
     nav_cases: "Case Studies",
+    nav_calc: "Estimator",
     nav_pages: "Managed Pages",
     nav_services: "Services",
     nav_about: "About",
@@ -123,7 +144,26 @@ const I18N = {
     visit_page: "Visit Page",
     lang_btn: "عربي",
     total_spend: "Total Spend",
-    verified_campaigns: "Verified Campaigns"
+    verified_campaigns: "Verified Campaigns",
+    calc_kicker: "Interactive Tool • Based on Real Benchmarks",
+    calc_title: "Estimate Results for Your Budget",
+    calc_desc: "Slide the budget and pick a goal to preview estimated impressions, reach & results based on verified campaign averages.",
+    calc_goal_label: "Campaign Goal",
+    calc_goal_msg: "Messaging",
+    calc_goal_eng: "Engagement",
+    calc_goal_clk: "Link Clicks / Visits",
+    calc_curr_label: "Currency",
+    calc_budget_label: "Suggested Monthly Budget",
+    calc_disclaimer: "* Estimates are based on verified StepsLearning & Robo Toys averages (actual results vary by niche & targeting).",
+    calc_out_title: "Estimated Performance",
+    calc_impr: "Est. Impressions",
+    calc_reach: "Est. Reach",
+    calc_cpr: "Avg. Cost / Result",
+    calc_cta: "Send This Plan on WhatsApp",
+    metric_impressions: "Impr.",
+    metric_reach: "Reach",
+    metric_results: "Results",
+    metric_spend: "Spend"
   }
 };
 
@@ -157,6 +197,36 @@ const CASE_STUDIES = [
       { label: "May '25", val: 489350, text: "489K" },
       { label: "Aug '25", val: 683119, text: "683K" }
     ],
+    chartSeries: {
+      impressions: [
+        { label: "Jan '25", val: 1020819, text: "1.02M" },
+        { label: "Mar '25", val: 289783, text: "289K" },
+        { label: "Apr '25", val: 564080, text: "564K" },
+        { label: "May '25", val: 489350, text: "489K" },
+        { label: "Aug '25", val: 683119, text: "683K" }
+      ],
+      reach: [
+        { label: "Jan '25", val: 653949, text: "654K" },
+        { label: "Mar '25", val: 160509, text: "160K" },
+        { label: "Apr '25", val: 301520, text: "301K" },
+        { label: "May '25", val: 277776, text: "278K" },
+        { label: "Aug '25", val: 442259, text: "442K" }
+      ],
+      results: [
+        { label: "Jan '25", val: 2297, text: "2,297 msg" },
+        { label: "Mar '25", val: 1910, text: "1,910 msg" },
+        { label: "Apr '25", val: 1411, text: "1,411 msg" },
+        { label: "May '25", val: 1717, text: "1,717 msg" },
+        { label: "Aug '25", val: 2158, text: "2,158 msg" }
+      ],
+      spend: [
+        { label: "Jan '25", val: 1664.97, text: "1,665 SAR" },
+        { label: "Mar '25", val: 790.21, text: "790 SAR" },
+        { label: "Apr '25", val: 1253.11, text: "1,253 SAR" },
+        { label: "May '25", val: 1060.0, text: "1,060 SAR" },
+        { label: "Aug '25", val: 1258.18, text: "1,258 SAR" }
+      ]
+    },
     tableHeaders: ["Period", "Messages", "Engagements", "Reach", "Impressions", "Spend (SAR)"],
     tableRows: [
       ["Jan 2025 (17 Msg)", "2,297", "—", "324,939", "542,641", "1,469.74"],
@@ -199,6 +269,28 @@ const CASE_STUDIES = [
       { label: "Mar '25", val: 202974, text: "203K" },
       { label: "Phase 3", val: 496482, text: "496K" }
     ],
+    chartSeries: {
+      impressions: [
+        { label: "Feb '25", val: 103768, text: "103K" },
+        { label: "Mar '25", val: 202974, text: "203K" },
+        { label: "Phase 3", val: 496482, text: "496K" }
+      ],
+      reach: [
+        { label: "Feb '25", val: 48259, text: "48K" },
+        { label: "Mar '25", val: 126756, text: "127K" },
+        { label: "Phase 3", val: 288280, text: "288K" }
+      ],
+      results: [
+        { label: "Feb '25", val: 1519, text: "1,519" },
+        { label: "Mar '25", val: 2642, text: "2,642" },
+        { label: "Phase 3", val: 4281, text: "4,281" }
+      ],
+      spend: [
+        { label: "Feb '25", val: 407.55, text: "$408" },
+        { label: "Mar '25", val: 972.91, text: "$973" },
+        { label: "Phase 3", val: 896.95, text: "$897" }
+      ]
+    },
     tableHeaders: ["Report Phase", "Campaigns", "Results", "Reach", "Impressions", "Spend (USD)"],
     tableRows: [
       ["Feb 2025 (Msg/Clicks/IG)", "5", "1,519", "48,259", "103,768", "$407.55"],
@@ -260,7 +352,7 @@ const MANAGED_PAGES = [
     stat: { ar: "حملات توعية وتبرعات", en: "Awareness & Outreach Campaigns" }
   },
   {
-    name: { ar: "صفحة مدرّس", en: "Educator Page" },
+    name: "Herr Ahmed Tarek",
     niche: { ar: "تعليم ودروس", en: "Education & Tutoring" },
     platform: "facebook",
     country: { ar: "مصر", en: "Egypt" },
@@ -269,7 +361,7 @@ const MANAGED_PAGES = [
     stat: { ar: "استقطاب طلاب وحملات رسائل", en: "Student Lead Gen & Messaging" }
   },
   {
-    name: { ar: "براند ملابس نسائي", en: "Women's Fashion Brand" },
+    name: "DS Elegant",
     niche: { ar: "أزياء وملابس نسائية", en: "Women's Fashion & Apparel" },
     platform: "facebook",
     country: { ar: "مصر", en: "Egypt" },
@@ -400,21 +492,118 @@ function t(obj) {
   return obj[currentLang] || obj.ar || obj.en;
 }
 
+const activeCaseMetric = {
+  stepslearning: "impressions",
+  robotoys: "impressions"
+};
+
+function renderCaseBars(c, metric) {
+  const series = (c.chartSeries && c.chartSeries[metric]) || c.chartData;
+  const maxVal = Math.max(...series.map(d => d.val));
+  return series
+    .map(d => {
+      const pct = Math.max(10, Math.round((d.val / maxVal) * 100));
+      return `
+        <div class="vbar-row" title="${d.label}: ${d.text}">
+          <span class="vbar-label">${d.label}</span>
+          <div class="vbar-track"><div class="vbar-fill" style="width:${pct}%"></div></div>
+          <span class="vbar-val ltr-num">${d.text}</span>
+        </div>`;
+    })
+    .join("");
+}
+
+let revealObserver = null;
+
+function observeAnimatedItems() {
+  if (!revealObserver) {
+    revealObserver = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.06, rootMargin: "0px 0px -24px 0px" }
+    );
+  }
+
+  document.querySelectorAll(".reveal:not(.visible)").forEach(el => revealObserver.observe(el));
+
+  const groupSelectors = [
+    ".metrics-row .metric-cell",
+    "#casesContainer .case-editorial",
+    "#pagesContainer .epage-card",
+    "#servicesContainer .cap-item",
+    "#experienceContainer .et-item",
+    "#skillsContainer .stack-pill"
+  ];
+
+  groupSelectors.forEach(sel => {
+    document.querySelectorAll(sel).forEach((el, idx) => {
+      el.classList.add("anim-item");
+      const capDelay = sel.includes("stack-pill") ? Math.min(idx * 35, 380) : Math.min(idx * 75, 450);
+      el.style.setProperty("--delay", `${capDelay}ms`);
+      if (!el.classList.contains("visible")) {
+        revealObserver.observe(el);
+      }
+    });
+  });
+
+  document.querySelectorAll(".profile-meta-card").forEach(el => {
+    el.classList.add("anim-item");
+    el.style.setProperty("--delay", "140ms");
+    if (!el.classList.contains("visible")) revealObserver.observe(el);
+  });
+}
+
+function triggerBump(el) {
+  if (!el) return;
+  el.classList.remove("num-bump");
+  void el.offsetWidth;
+  el.classList.add("num-bump");
+}
+
+window.switchCaseMetric = function (caseId, metric) {
+  const c = CASE_STUDIES.find(x => x.id === caseId);
+  if (!c) return;
+  activeCaseMetric[caseId] = metric;
+
+  const barsEl = document.getElementById(`bars-${caseId}`);
+  if (barsEl) {
+    barsEl.innerHTML = renderCaseBars(c, metric);
+    const fills = barsEl.querySelectorAll(".vbar-fill");
+    fills.forEach(f => {
+      const target = f.style.width;
+      f.style.width = "0%";
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          f.style.width = target;
+        });
+      });
+    });
+  }
+
+  document.querySelectorAll(`[data-case-tabs="${caseId}"] .chart-tab`).forEach(btn => {
+    btn.classList.toggle("active", btn.getAttribute("data-metric") === metric);
+  });
+};
+
 function renderCases() {
   const container = document.getElementById("casesContainer");
   const dict = I18N[currentLang];
+  const metricKeys = ["impressions", "reach", "results", "spend"];
+
   container.innerHTML = CASE_STUDIES.map(c => {
-    const maxVal = Math.max(...c.chartData.map(d => d.val));
-    const barsHtml = c.chartData
-      .map(d => {
-        const pct = Math.max(10, Math.round((d.val / maxVal) * 100));
-        return `
-          <div class="vbar-row">
-            <span class="vbar-label">${d.label}</span>
-            <div class="vbar-track"><div class="vbar-fill" style="width:${pct}%"></div></div>
-            <span class="vbar-val ltr-num">${d.text}</span>
-          </div>`;
-      })
+    const activeMetric = activeCaseMetric[c.id] || "impressions";
+    const barsHtml = renderCaseBars(c, activeMetric);
+
+    const tabsHtml = metricKeys
+      .map(
+        m => `<button type="button" class="chart-tab ${m === activeMetric ? "active" : ""}" data-metric="${m}" onclick="switchCaseMetric('${c.id}', '${m}')">${dict["metric_" + m]}</button>`
+      )
       .join("");
 
     const kpisHtml = c.kpis
@@ -422,7 +611,7 @@ function renderCases() {
       .join("");
 
     return `
-      <article class="case-editorial">
+      <article class="case-editorial glow-card">
         <div class="case-info">
           <div>
             <div class="case-meta-line">
@@ -441,10 +630,10 @@ function renderCases() {
 
         <div class="case-visual">
           <div class="visual-top">
-            <h4>${t(c.chartTitle)}</h4>
+            <div class="chart-metric-tabs" data-case-tabs="${c.id}">${tabsHtml}</div>
             <span class="visual-chip">${c.chartUnit}</span>
           </div>
-          <div class="visual-bars">${barsHtml}</div>
+          <div class="visual-bars" id="bars-${c.id}">${barsHtml}</div>
           <div class="visual-foot">
             <span>${dict.total_spend}: <strong class="ltr-num">${c.spend}</strong></span>
             <span>${dict.verified_campaigns}: <strong class="ltr-num">${c.campaignsCount}</strong></span>
@@ -537,6 +726,8 @@ function applyTranslations() {
   renderServices();
   renderExperience();
   renderSkills();
+  updateEstimator();
+  observeAnimatedItems();
 }
 
 window.openReport = function (id) {
@@ -591,25 +782,152 @@ function animateCounters() {
 }
 
 function setupScrollReveal() {
-  const observer = new IntersectionObserver(
-    entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.08 }
-  );
+  observeAnimatedItems();
+}
 
-  document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+/* =========================================
+   INTERACTIVE AD BUDGET ESTIMATOR
+   ========================================= */
+const EST_CONFIG = {
+  SAR: { min: 500, max: 15000, step: 250, defaultVal: 1500, rateToSar: 1, ticks: ["500", "5,000", "10,000", "15,000"] },
+  USD: { min: 150, max: 4000, step: 50, defaultVal: 500, rateToSar: 3.75, ticks: ["$150", "$1,000", "$2,500", "$4,000"] },
+  EGP: { min: 3000, max: 100000, step: 1000, defaultVal: 15000, rateToSar: 0.075, ticks: ["3K", "30K", "65K", "100K"] }
+};
+
+// Benchmarks derived from verified StepsLearning & Robo Toys reports (in SAR)
+const EST_BENCHMARKS_SAR = {
+  messages: {
+    cprSar: 0.65,
+    imprPerSar: 400,
+    reachRatio: 0.6,
+    badge: "Messaging",
+    label: { ar: "رسالة عميل متوقعة", en: "Est. Customer Messages" }
+  },
+  engagement: {
+    cprSar: 0.0025,
+    imprPerSar: 1650,
+    reachRatio: 0.72,
+    badge: "Engagement",
+    label: { ar: "تفاعل متوقع (Post Engagement)", en: "Est. Post Engagements" }
+  },
+  clicks: {
+    cprSar: 0.45,
+    imprPerSar: 520,
+    reachRatio: 0.56,
+    badge: "Clicks / Visits",
+    label: { ar: "نقرة / زيارة متوقعة", en: "Est. Link Clicks / Visits" }
+  }
+};
+
+let estGoal = "messages";
+let estCurrency = "SAR";
+
+function formatCompact(n) {
+  if (n >= 1000000) return (n / 1000000).toFixed(2).replace(/\.00$/, "") + "M";
+  if (n >= 10000) return Math.round(n / 1000) + "K";
+  return Math.round(n).toLocaleString("en-US");
+}
+
+function formatMoneyShort(val, curr) {
+  if (curr === "USD") return "$" + Number(val).toLocaleString("en-US");
+  return Number(val).toLocaleString("en-US") + " " + curr;
+}
+
+function updateEstimator() {
+  const slider = document.getElementById("estBudgetRange");
+  if (!slider) return;
+
+  const budget = Number(slider.value);
+  const cfg = EST_CONFIG[estCurrency];
+  const bench = EST_BENCHMARKS_SAR[estGoal];
+
+  const budgetSar = budget * cfg.rateToSar;
+  const estResults = Math.round(budgetSar / bench.cprSar);
+  const estImpr = Math.round(budgetSar * bench.imprPerSar);
+  const estReach = Math.round(estImpr * bench.reachRatio);
+  const cprLocal = bench.cprSar / cfg.rateToSar;
+
+  document.getElementById("estBudgetValue").textContent = formatMoneyShort(budget, estCurrency);
+  document.getElementById("estGoalBadge").textContent = bench.badge;
+  const primaryEl = document.getElementById("estPrimaryNum");
+  primaryEl.textContent = "~" + formatCompact(estResults);
+  triggerBump(primaryEl);
+  document.getElementById("estPrimaryLabel").textContent = t(bench.label);
+  document.getElementById("estImpressions").textContent = "~" + formatCompact(estImpr);
+  document.getElementById("estReach").textContent = "~" + formatCompact(estReach);
+
+  const cprStr = cprLocal < 0.05 ? cprLocal.toFixed(4) : cprLocal.toFixed(2);
+  document.getElementById("estCpr").textContent = "~" + (estCurrency === "USD" ? "$" + cprStr : cprStr + " " + estCurrency);
+
+  const waBtn = document.getElementById("estWaBtn");
+  if (waBtn) {
+    const msgAr = `السلام عليكم يا محمد، جربت الحاسبة على موقعك.\nالهدف: ${bench.badge}\nالميزانية المقترحة: ${formatMoneyShort(budget, estCurrency)}\nحابب نبدأ ونرتب خطة إعلانات!`;
+    const msgEn = `Hi Mohamed, I tried the budget estimator on your portfolio.\nGoal: ${bench.badge}\nBudget: ${formatMoneyShort(budget, estCurrency)}\nLet's discuss a campaign plan!`;
+    waBtn.href = `https://wa.me/201125552130?text=${encodeURIComponent(currentLang === "ar" ? msgAr : msgEn)}`;
+  }
+}
+
+function setupEstimator() {
+  const slider = document.getElementById("estBudgetRange");
+  if (!slider) return;
+
+  slider.addEventListener("input", updateEstimator);
+
+  document.querySelectorAll("#estGoalPills .est-pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#estGoalPills .est-pill").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      estGoal = btn.getAttribute("data-goal");
+      updateEstimator();
+    });
+  });
+
+  document.querySelectorAll("#estCurrencyPills .est-pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#estCurrencyPills .est-pill").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      estCurrency = btn.getAttribute("data-curr");
+      const cfg = EST_CONFIG[estCurrency];
+      slider.min = cfg.min;
+      slider.max = cfg.max;
+      slider.step = cfg.step;
+      slider.value = cfg.defaultVal;
+      const ticksEl = document.getElementById("estTicks");
+      if (ticksEl) ticksEl.innerHTML = cfg.ticks.map(tk => `<span>${tk}</span>`).join("");
+      updateEstimator();
+    });
+  });
+
+  updateEstimator();
+}
+
+function setupCursorGlow() {
+  document.addEventListener("mousemove", e => {
+    const card = e.target.closest(".glow-card, .case-editorial, .epage-card");
+    if (!card) return;
+    const rect = card.getBoundingClientRect();
+    card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+    card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+  });
+}
+
+function setupScrollProgress() {
+  const bar = document.getElementById("scrollProgress");
+  if (!bar) return;
+  window.addEventListener("scroll", () => {
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(100, (window.scrollY / docHeight) * 100) : 0;
+    bar.style.width = `${pct}%`;
+  }, { passive: true });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   applyTranslations();
   animateCounters();
   setupScrollReveal();
+  setupEstimator();
+  setupCursorGlow();
+  setupScrollProgress();
 
   document.getElementById("langToggle").addEventListener("click", () => {
     currentLang = currentLang === "ar" ? "en" : "ar";
@@ -622,6 +940,7 @@ document.addEventListener("DOMContentLoaded", () => {
       btn.classList.add("active");
       activeFilter = btn.getAttribute("data-filter");
       renderPages();
+      observeAnimatedItems();
     });
   });
 

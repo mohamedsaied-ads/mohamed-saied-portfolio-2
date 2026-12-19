@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
   <!-- Floating Editorial Glass Navbar -->
   <header class="nav-wrapper" id="navbar">
     <nav class="nav-pill">
@@ -21,6 +24,7 @@
 
       <div class="nav-links" id="navLinks">
         <a href="#cases" data-i18n="nav_cases">دراسات الحالة</a>
+        <a href="#estimator" data-i18n="nav_calc">الحاسبة</a>
         <a href="#clients" data-i18n="nav_pages">الصفحات</a>
         <a href="#services" data-i18n="nav_services">الخدمات</a>
         <a href="#about" data-i18n="nav_about">عني</a>
@@ -196,6 +200,93 @@
       </div>
 
       <div class="cases-showcase" id="casesContainer"></div>
+    </div>
+  </section>
+
+  <!-- Interactive Ad Results Estimator -->
+  <section class="section section-offwhite" id="estimator">
+    <div class="container">
+      <div class="section-top reveal">
+        <div>
+          <span class="eyebrow" data-i18n="calc_kicker">تجربة تفاعلية • بناءً على متوسطات حقيقية</span>
+          <h2 class="section-heading" data-i18n="calc_title">احسب النتائج المتوقعة لميزانيتك</h2>
+        </div>
+        <p class="section-lead" data-i18n="calc_desc">
+          حرّك المؤشر واختار هدف حملتك عشان تشوف تقدير تقريبي للظهور والوصول والنتائج بناءً على أداء حملاتي الموثّقة.
+        </p>
+      </div>
+
+      <div class="estimator-card glow-card reveal">
+        <div class="est-controls">
+          <div class="est-group">
+            <label class="est-label" data-i18n="calc_goal_label">هدف الحملة</label>
+            <div class="est-pills" id="estGoalPills">
+              <button class="est-pill active" type="button" data-goal="messages" data-i18n="calc_goal_msg">رسائل (Messaging)</button>
+              <button class="est-pill" type="button" data-goal="engagement" data-i18n="calc_goal_eng">تفاعل (Engagement)</button>
+              <button class="est-pill" type="button" data-goal="clicks" data-i18n="calc_goal_clk">زيارات / نقرات</button>
+            </div>
+          </div>
+
+          <div class="est-group">
+            <label class="est-label" data-i18n="calc_curr_label">العملة</label>
+            <div class="est-pills" id="estCurrencyPills">
+              <button class="est-pill active" type="button" data-curr="SAR">SAR</button>
+              <button class="est-pill" type="button" data-curr="USD">USD</button>
+              <button class="est-pill" type="button" data-curr="EGP">EGP</button>
+            </div>
+          </div>
+
+          <div class="est-group">
+            <div class="est-slider-head">
+              <label class="est-label" for="estBudgetRange" data-i18n="calc_budget_label">الميزانية الشهرية المقترحة</label>
+              <strong class="est-budget-readout ltr-num" id="estBudgetValue">1,500 SAR</strong>
+            </div>
+            <input type="range" id="estBudgetRange" class="est-slider" min="500" max="15000" step="250" value="1500" />
+            <div class="est-slider-ticks ltr-num" id="estTicks">
+              <span>500</span>
+              <span>5,000</span>
+              <span>10,000</span>
+              <span>15,000</span>
+            </div>
+          </div>
+
+          <p class="est-disclaimer" data-i18n="calc_disclaimer">
+            * الأرقام تقديرية مستندة إلى متوسطات تقارير StepsLearning و Robo Toys الفعلية (وقد تختلف حسب المجال والاستهداف).
+          </p>
+        </div>
+
+        <div class="est-output">
+          <div class="est-output-head">
+            <span class="spotlight-kicker" data-i18n="calc_out_title">توقعات الأداء التقديرية</span>
+            <span class="visual-chip" id="estGoalBadge">Messaging</span>
+          </div>
+
+          <div class="est-primary-box">
+            <div class="est-primary-num ltr-num" id="estPrimaryNum">~2,300</div>
+            <div class="est-primary-label" id="estPrimaryLabel">رسالة عميل متوقعة</div>
+          </div>
+
+          <div class="est-sub-grid">
+            <div class="est-sub-box">
+              <strong class="ltr-num" id="estImpressions">~600K</strong>
+              <span data-i18n="calc_impr">ظهور متوقع</span>
+            </div>
+            <div class="est-sub-box">
+              <strong class="ltr-num" id="estReach">~360K</strong>
+              <span data-i18n="calc_reach">وصول متوقع</span>
+            </div>
+            <div class="est-sub-box">
+              <strong class="ltr-num" id="estCpr">~0.65 SAR</strong>
+              <span data-i18n="calc_cpr">متوسط تكلفة النتيجة</span>
+            </div>
+          </div>
+
+          <a id="estWaBtn" href="https://wa.me/201125552130" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-full">
+            <span data-i18n="calc_cta">ابعتلي الخطة دي على واتساب</span>
+            <span class="btn-arrow">↗</span>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
